@@ -97,3 +97,6 @@ This hardware project was designed in **KiCad 10.0**:
 
 
 * Hardware revision: **Rev 1.0**
+* [node IO.pdf](https://github.com/user-attachments/files/36292038/node.IO.pdf)
+<img width="1364" height="725" alt="NODE IO PHY" src="https://github.com/user-attachments/assets/479d3341-b594-46ca-b434-9114bc1c5077" />
+
